@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Movello — Operations Console (Demo)</title>
+  <meta name="theme-color" content="#064B32"/>
+  <link rel="manifest" href="manifest.json"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo"></span><b>Movello</b><span class="env">• Demo</span></div>
+    <nav class="tabs" id="tabs"></nav>
+    <div class="user">
+      <select id="role">
+        <option value="owner">Owner</option>
+        <option value="ops">Movello Staff</option>
+        <option value="customer">Customer</option>
+        <option value="driver">Driver</option>
+        <option value="helper">Helper</option>
+        <option value="supplier">Supplier</option>
+      </select>
+      <button id="install" class="ghost">Install App</button>
+    </div>
+  </header>
+  <main id="view"></main>
+  <footer>© <span id="y"></span> Movello • Demo scaffold. No real payments or tracking. Phone numbers hidden.</footer>
+  <script src="app.js"></script>
+</body>
+</html>
